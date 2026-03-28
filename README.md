@@ -19,3 +19,5 @@ Codex学習用の記録リポジトリです。
 2. Codexの返答を `outputs/` に保存
 3. 学びを `notes/learnings.md` に追記
 4. 改善点を `notes/mistakes.md` に追記
+
+## Windows����ڑ��e�X�g
