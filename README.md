@@ -20,4 +20,4 @@ Codex学習用の記録リポジトリです。
 3. 学びを `notes/learnings.md` に追記
 4. 改善点を `notes/mistakes.md` に追記
 
-## Windows����ڑ��e�X�g
+## Windowsから接続テストを追加
